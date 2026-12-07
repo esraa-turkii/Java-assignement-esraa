@@ -5,7 +5,7 @@ public class NumberAnalyzer {
      * Starts the Number Analyzer application.
      * Displays the menu and handles the user's choices
      * until the user selects the exit option.
-     * test
+     *
      * @param args command-line arguments
      */
     public static void main(String[] args) {
